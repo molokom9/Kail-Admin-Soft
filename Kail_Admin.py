@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-ail Admin — менеджер Telegram-ботов (Linux + Windows).
+Kail Admin — менеджер Telegram-ботов (Linux + Windows).
 
 Положи файл в папку с ботами (*.py) и запусти:  python3 kail_admin.py  (Windows: python kail_admin.py)
 """
